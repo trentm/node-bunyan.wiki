@@ -1,3 +1,2 @@
-Welcome to the node-bunyan wiki!
+Welcome to the node-bunyan wiki! Here-in maintainer and community-written content about Bunyan.
 
-Test content by joyent-automation account.
