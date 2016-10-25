@@ -14,15 +14,15 @@ Note that if this ends up not being well maintained, then [an npm bunyan search]
 
 ## Streams
 
-- [mcavage/node-bunyan-syslog](https://github.com/mcavage/node-bunyan-syslog)
-  provides support for directing bunyan logging to a syslog server.
-- [qualitybath/bunyan-slack](https://github.com/qualitybath/bunyan-slack) Bunyan
+- [node-bunyan-syslog](https://github.com/mcavage/node-bunyan-syslog) -
+  Directing bunyan logging to a syslog server.
+- [bunyan-slack](https://github.com/qualitybath/bunyan-slack) - Bunyan
   stream for Slack chat integration.
-- [qualitybath/bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz)
+- [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) -
   Bunyan stream for sending automated crash reports to FogBugz
-- [mirkokiefer/bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch)
+- [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) -
   Bunyan stream for sending logs to AWS CloudWatch.
-- [trentm/node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) A
+- [node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) - A
   demo showing how to use a winston logger with a bunyan-using library
 
 ## Other Languages
