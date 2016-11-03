@@ -17,15 +17,15 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 
 ## Streams
 
-- syslog: [node-bunyan-syslog](https://github.com/mcavage/node-bunyan-syslog) - Directing bunyan logging to a syslog server.
-- slack [bunyan-slack](https://github.com/qualitybath/bunyan-slack) - Bunyan stream for Slack chat integration.
-- fogbugz: [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) - Bunyan stream for sending automated crash reports to FogBugz
-- cloudwatch: [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) - Bunyan stream for sending logs to AWS CloudWatch.
-- winston: [node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) - A demo showing how to use a winston logger with a bunyan-using library. Also a [comparison of Winston and Bunyan](http://strongloop.com/strongblog/compare-node-js-logging-winston-bunyan/).
-- RequestCaptureStream: TODO: point to the `RequestCaptureStream` example from restify.
-- gelf: [gelf-stream](https://github.com/mhart/gelf-stream) - Bunyan + Graylog2
-- logentries: [logentries-stream](https://www.npmjs.org/package/logentries-stream) - Bunyan integration for <https://logentries.com>
-- kafka: [bunyan-kafka](https://github.com/yunong/bunyan-kafka) - Bunyan integration for Kafka
+- [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) - Bunyan stream for sending logs to AWS CloudWatch.
+- [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) - Bunyan stream for sending automated crash reports to FogBugz
+- [gelf-stream](https://github.com/mhart/gelf-stream) - Bunyan + Graylog2
+- [bunyan-kafka](https://github.com/yunong/bunyan-kafka) - Bunyan integration for Kafka
+- [logentries-stream](https://www.npmjs.org/package/logentries-stream) - Bunyan integration for <https://logentries.com>
+- TODO: point to the `RequestCaptureStream` example from restify.
+- [bunyan-slack](https://github.com/qualitybath/bunyan-slack) - Bunyan stream for Slack chat integration.
+- [node-bunyan-syslog](https://github.com/mcavage/node-bunyan-syslog) - Directing bunyan logging to a syslog server.
+- [node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) - A demo showing how to use a winston logger with a bunyan-using library. Also a [comparison of Winston and Bunyan](http://strongloop.com/strongblog/compare-node-js-logging-winston-bunyan/).
 
 ## Frameworks
 
