@@ -2,29 +2,34 @@ A (not so-)curated list of Bunyan-related software.
 
 
 Inspired by [awesome-php](https://github.com/ziadoz/awesome-php).
-Note that if this ends up not being well maintained, then [an npm bunyan search](https://www.npmjs.com/search?q=bunyan) might work better for you.
+Please feel free to add links!
+Note that if this ends up not being well maintained, then [an npm bunyan
+search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 
 
 # Table of Contents
 
-- Streams
-- Other Languages
+- [Streams](#streams)
+- [Frameworks](#frameworks)
+- [Other Languages](#other-languages)
 
 * * *
 
 ## Streams
 
-- [node-bunyan-syslog](https://github.com/mcavage/node-bunyan-syslog) -
-  Directing bunyan logging to a syslog server.
-- [bunyan-slack](https://github.com/qualitybath/bunyan-slack) - Bunyan
-  stream for Slack chat integration.
-- [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) -
-  Bunyan stream for sending automated crash reports to FogBugz
-- [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) -
-  Bunyan stream for sending logs to AWS CloudWatch.
-- [node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) - A
-  demo showing how to use a winston logger with a bunyan-using library
+- [node-bunyan-syslog](https://github.com/mcavage/node-bunyan-syslog) - Directing bunyan logging to a syslog server.
+- [bunyan-slack](https://github.com/qualitybath/bunyan-slack) - Bunyan stream for Slack chat integration.
+- [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) - Bunyan stream for sending automated crash reports to FogBugz
+- [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) - Bunyan stream for sending logs to AWS CloudWatch.
+- [node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) - A demo showing how to use a winston logger with a bunyan-using library. Also a [comparison of Winston and Bunyan](http://strongloop.com/strongblog/compare-node-js-logging-winston-bunyan/).
+- TODO: point to the `RequestCaptureStream` example from restify.
+- [gelf-stream](https://github.com/mhart/gelf-stream) - Bunyan + Graylog2
+
+## Frameworks
+
+- [express-bunyan-logger](https://github.com/villadora/express-bunyan-logger) - Bunyan middleware for Express
 
 ## Other Languages
 
-- Rust slog bunyan formatter (https://crates.io/crates/slog-bunyan)
+- [slog-bunyan](https://crates.io/crates/slog-bunyan) - Rust slog bunyan formatter.
+- [bash-bunyan](https://github.com/trevoro/bash-bunyan) - A simple bunyan for Bash.
