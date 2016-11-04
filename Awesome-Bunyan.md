@@ -35,3 +35,4 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 
 - [slog-bunyan](https://crates.io/crates/slog-bunyan) - Rust slog bunyan formatter.
 - [bash-bunyan](https://github.com/trevoro/bash-bunyan) - A simple bunyan for Bash.
+- [Ougai](https://github.com/tilfin/ougai) - A Ruby logging library compatible with Bunyan.
