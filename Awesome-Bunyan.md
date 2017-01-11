@@ -25,6 +25,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - TODO: point to the `RequestCaptureStream` example from restify.
 - [bunyan-slack](https://github.com/qualitybath/bunyan-slack) - Bunyan stream for Slack chat integration.
 - [node-bunyan-syslog](https://github.com/mcavage/node-bunyan-syslog) - Directing bunyan logging to a syslog server.
+- [modern-syslog](https://github.com/strongloop/modern-syslog) - Uses libc syslog API, but is async. See [usage with bunyan example](https://github.com/trentm/node-bunyan/issues/453).
 - [node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) - A demo showing how to use a winston logger with a bunyan-using library. Also a [comparison of Winston and Bunyan](http://strongloop.com/strongblog/compare-node-js-logging-winston-bunyan/).
 
 ## Frameworks
