@@ -19,7 +19,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 
 - [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) - Bunyan stream for sending logs to AWS CloudWatch.
 - [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) - Bunyan stream for sending automated crash reports to FogBugz
-- [gelf-stream](https://github.com/mhart/gelf-stream) - Bunyan + Graylog2
+- [gelf-stream](https://github.com/mhart/gelf-stream) - Bunyan + Graylog2 (!!! has a bug that crashes when objects with circular references given https://github.com/mhart/gelf-stream/issues/15)
 - [bunyan-kafka](https://github.com/yunong/bunyan-kafka) - Bunyan integration for Kafka
 - [logentries-stream](https://www.npmjs.org/package/logentries-stream) - Bunyan integration for <https://logentries.com>
 - TODO: point to the `RequestCaptureStream` example from restify.
