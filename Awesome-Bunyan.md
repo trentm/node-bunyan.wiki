@@ -12,6 +12,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [Streams](#streams)
 - [Frameworks](#frameworks)
 - [Other Languages](#other-languages)
+- [Log collectors](#log-collectors)
 
 * * *
 
@@ -38,3 +39,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [slog-bunyan](https://crates.io/crates/slog-bunyan) - Rust slog bunyan formatter.
 - [bash-bunyan](https://github.com/trevoro/bash-bunyan) - A simple bunyan for Bash.
 - [Ougai](https://github.com/tilfin/ougai) - A Ruby logging library compatible with Bunyan.
+
+## Log collectors
+- [Fluentd](http://docs.fluentd.org) - the Ruby gem [fluent-plugin-jsonish](https://rubygems.org/) contains a nodejs_bunyan input plugin
+
