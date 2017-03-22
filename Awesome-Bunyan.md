@@ -41,5 +41,5 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [Ougai](https://github.com/tilfin/ougai) - A Ruby logging library compatible with Bunyan.
 
 ## Log collectors
-- [Fluentd](http://docs.fluentd.org) - the Ruby gem [fluent-plugin-jsonish](https://rubygems.org/) contains a nodejs_bunyan input plugin
+- [Fluentd](http://docs.fluentd.org) - the Ruby gem [fluent-plugin-jsonish](https://rubygems.org/gems/fluent-plugin-jsonish) contains a nodejs_bunyan input plugin
 
