@@ -19,7 +19,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 ## Streams
 
 - [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) - Bunyan stream for sending logs to AWS CloudWatch.
-- [bunyan-dynamo](https://github.com/ssmereka/bunyan-dynamo): Bunyan stream for sending logs to AWS [DynamoDB](https://aws.amazon.com/dynamodb/).
+- [bunyan-dynamo](https://github.com/ssmereka/bunyan-dynamo) - Bunyan stream for sending logs to AWS [DynamoDB](https://aws.amazon.com/dynamodb/).
 - [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) - Bunyan stream for sending automated crash reports to FogBugz
 - [gelf-stream](https://github.com/mhart/gelf-stream) - Bunyan + Graylog2 (!!! has a bug that crashes when objects with circular references given https://github.com/mhart/gelf-stream/issues/15)
 - [bunyan-kafka](https://github.com/yunong/bunyan-kafka) - Bunyan integration for Kafka
