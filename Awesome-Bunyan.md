@@ -23,6 +23,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [bunyan-fogbugz](https://github.com/qualitybath/bunyan-fogbugz) - Bunyan stream for sending automated crash reports to FogBugz
 - [gelf-stream](https://github.com/mhart/gelf-stream) - Bunyan + Graylog2 (!!! has a bug that crashes when objects with circular references given https://github.com/mhart/gelf-stream/issues/15)
 - [bunyan-kafka](https://github.com/yunong/bunyan-kafka) - Bunyan integration for Kafka
+- [bunyan-transport](https://www.npmjs.com/package/bunyan-transport) - Light weight Bunyan transport stream for logentries (No dependency on any other module)
 - [logentries-stream](https://www.npmjs.org/package/logentries-stream) - Bunyan integration for <https://logentries.com>
 - TODO: point to the `RequestCaptureStream` example from restify.
 - [bunyan-slack](https://github.com/qualitybath/bunyan-slack) - Bunyan stream for Slack chat integration.
