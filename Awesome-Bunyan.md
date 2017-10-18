@@ -32,6 +32,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [node-bunyan-winston](https://github.com/trentm/node-bunyan-winston) - A demo showing how to use a winston logger with a bunyan-using library. Also a [comparison of Winston and Bunyan](http://strongloop.com/strongblog/compare-node-js-logging-winston-bunyan/).
 - [bunyan-newrelic-stream](https://github.com/pwmckenna/bunyan-newrelic-stream) - Bunyan integration with NewRelic that reports anything logged at log level `error`.
 - [bunyan-elasticsearch-bulk](https://github.com/Milad/bunyan-elasticsearch-bulk) - Sends logs to an Elastic Search server in bulk, to save resources.
+- [bunyan-seq](https://github.com/datalust/bunyan-seq) - Bunyan stream for Seq event logs
 
 ## Frameworks
 
