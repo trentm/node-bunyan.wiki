@@ -33,6 +33,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [bunyan-newrelic-stream](https://github.com/pwmckenna/bunyan-newrelic-stream) - Bunyan integration with NewRelic that reports anything logged at log level `error`.
 - [bunyan-elasticsearch-bulk](https://github.com/Milad/bunyan-elasticsearch-bulk) - Sends logs to an Elastic Search server in bulk, to save resources.
 - [bunyan-seq](https://github.com/datalust/bunyan-seq) - Bunyan stream for Seq event logs
+- [bunyan-logstash-tcp](https://github.com/transcovo/bunyan-logstash-tcp) - Logstash TCP stream for Bunyan
 
 ## Frameworks
 
