@@ -38,6 +38,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 ## Frameworks
 
 - [express-bunyan-logger](https://github.com/villadora/express-bunyan-logger) - Bunyan middleware for Express
+- [browser-bunyan](https://github.com/philmander/browser-bunyan) - An adaptation of Bunyan specifically for the browser.
 
 ## Other Languages
 
