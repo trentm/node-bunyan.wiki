@@ -40,6 +40,9 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [express-bunyan-logger](https://github.com/villadora/express-bunyan-logger) - Bunyan middleware for Express
 - [browser-bunyan](https://github.com/philmander/browser-bunyan) - An adaptation of Bunyan specifically for the browser.
 
+## Monkey Patches
+- [@northscaler/bunyaner](https://www.npmjs.com/package/@northscaler/bunyaner) - Enhancements to bunyan: log methods return values for inline logging & support deferred logging
+
 ## Other Languages
 
 - [slog-bunyan](https://crates.io/crates/slog-bunyan) - Rust slog bunyan formatter.
