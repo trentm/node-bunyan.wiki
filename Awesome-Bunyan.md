@@ -17,6 +17,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 * * *
 
 ## Streams
+- [bunyan-logrocket](https://github.com/Audibene-GMBH/bunyan-logrocket-stream) - Bunyan stream for sending logs to LogRocket.
 - [bunyan-cloudwatch](https://github.com/mirkokiefer/bunyan-cloudwatch) - Bunyan stream for sending logs to AWS CloudWatch.
 - [bunyan-nats](https://github.com/dioptre/bunyan-nats) - Bunyan for NATS.io
 - [bunyan-dynamo](https://github.com/ssmereka/bunyan-dynamo) - Bunyan stream for sending logs to AWS [DynamoDB](https://aws.amazon.com/dynamodb/).
