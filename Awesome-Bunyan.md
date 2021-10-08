@@ -35,6 +35,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [bunyan-elasticsearch-bulk](https://github.com/Milad/bunyan-elasticsearch-bulk) - Sends logs to an Elastic Search server in bulk, to save resources.
 - [bunyan-seq](https://github.com/datalust/bunyan-seq) - Bunyan stream for Seq event logs
 - [bunyan-logstash-tcp](https://github.com/transcovo/bunyan-logstash-tcp) - Logstash TCP stream for Bunyan
+- [bunyan-teams](https://www.npmjs.com/package/bunyan-teams) - Teams incoming weebhook for Bunyan
 
 ## Frameworks
 
