@@ -50,6 +50,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [slog-bunyan](https://crates.io/crates/slog-bunyan) - Rust slog bunyan formatter.
 - [bash-bunyan](https://github.com/trevoro/bash-bunyan) - A simple bunyan for Bash.
 - [Ougai](https://github.com/tilfin/ougai) - A Ruby logging library compatible with Bunyan.
+- [log4j2-bunyan-layout](https://github.com/dekobon/log4j2-bunyan-layout) - A Java Log4j2 bunyan log output format.
 
 ## Log collectors
 - [Fluentd](http://docs.fluentd.org) - the Ruby gem [fluent-plugin-jsonish](https://rubygems.org/gems/fluent-plugin-jsonish) contains a nodejs_bunyan input plugin
