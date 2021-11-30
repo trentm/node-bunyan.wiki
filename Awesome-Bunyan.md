@@ -13,6 +13,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [Frameworks](#frameworks)
 - [Other Languages](#other-languages)
 - [Log collectors](#log-collectors)
+- [Viewers](#viewers)
 
 * * *
 
@@ -55,3 +56,5 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 ## Log collectors
 - [Fluentd](http://docs.fluentd.org) - the Ruby gem [fluent-plugin-jsonish](https://rubygems.org/gems/fluent-plugin-jsonish) contains a nodejs_bunyan input plugin
 
+## Viewers
+- [bunyan-view](https://github.com/dekobon/bunyan-view) - a rust port of the bunyan CLI command
