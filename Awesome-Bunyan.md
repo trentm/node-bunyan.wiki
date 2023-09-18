@@ -37,6 +37,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [bunyan-seq](https://github.com/datalust/bunyan-seq) - Bunyan stream for Seq event logs
 - [bunyan-logstash-tcp](https://github.com/transcovo/bunyan-logstash-tcp) - Logstash TCP stream for Bunyan
 - [bunyan-teams](https://www.npmjs.com/package/bunyan-teams) - Teams incoming weebhook for Bunyan
+- [bunyan-chat](https://github.com/CarlosLecval/bunyan-chat) - Bunyan stream for Slack and Discord webhooks
 
 ## Frameworks
 
