@@ -38,6 +38,7 @@ search](https://www.npmjs.com/search?q=bunyan) might work better for you.
 - [bunyan-logstash-tcp](https://github.com/transcovo/bunyan-logstash-tcp) - Logstash TCP stream for Bunyan
 - [bunyan-teams](https://www.npmjs.com/package/bunyan-teams) - Teams incoming weebhook for Bunyan
 - [bunyan-chat](https://github.com/CarlosLecval/bunyan-chat) - Bunyan stream for Slack and Discord webhooks
+- [datadog-logger-integrations](https://github.com/marklai1998/datadog-logger-integrations) - Bunyan stream for [Datadog](https://www.datadoghq.com/)
 
 ## Frameworks
 
